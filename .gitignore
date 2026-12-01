@@ -1,0 +1,5 @@
+# Build outputs and local runtime files — nothing the entry ships.
+node_modules/
+output/
+*.log
+.DS_Store
